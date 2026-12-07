@@ -1,0 +1,19 @@
+# KiCad local state, backups, and caches
+.history/
+*-backups/
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+_autosave-*
+fp-info-cache
+~*.lck
+*.bak
+*.bck
+*-cache.lib
+*.dcm.bak
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

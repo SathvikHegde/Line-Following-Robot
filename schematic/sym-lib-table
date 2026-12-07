@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "LineFollower")(type "KiCad")(uri "${KIPRJMOD}/LineFollower.kicad_sym")(options "")(descr "Custom replica symbols for 2-Wheel PID Line Follower"))
+)
