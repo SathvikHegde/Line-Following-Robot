@@ -1,0 +1,1 @@
+Note: I couldn't find the exact chassis online to buy which will fit our dimensions so I am leaving that blank for now. Also, I couldn't figure out if the selected IR sensor gives out a smooth analog signal or a digial one. The currently selected one maybe a digital one (or an analog).
